@@ -10,7 +10,7 @@
 [![CMS](https://img.shields.io/badge/CMS-%23B1565A?style=flat&logo=wordpress&logoColor=white)](./CMS)
 - [Introduction to My Chosen CMS](./CMS#introduction-to-my-chosen-cms)
 - [Startup Instructions](./CMS#startup-instructions)
-- [My CV Page](./CMS#my-cv-page)
+- [My CV Page](./CMS#My-CV-Page)
 
 [![Databases](https://img.shields.io/badge/Databases-%234C2977?style=flat&logo=sqlite&logoColor=white)](./Databases)
 - [MongoDB Docker Compose](./Databases#mongodb-docker-compose)
