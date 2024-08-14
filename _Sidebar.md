@@ -1,6 +1,6 @@
 [![Home](https://img.shields.io/badge/Home%20Page-%234B0082?style=flat&logo=googlehome&logoColor=white)](./Home)
 
-[![Collaboration Tools](https://img.shields.io/badge/Collaboration%20Tools-%23007ACC?style=flat&logo=github&logoColor=white)](./Collaboration-Tools-Assignment)
+[![Collaboration Tools](https://img.shields.io/badge/Collaboration%20Tools-%23007ACC?style=flat&logo=github&logoColor=white)](./Collaboration-Tools)
 - [Introduction to Docker](./Collaboration-Tools-Assignment#introduction-to-docker)
 - [Installation Instructions](./Collaboration-Tools-Assignment#installation-instructions)
 - [Basic Commands](./Collaboration-Tools-Assignment#basic-commands)
