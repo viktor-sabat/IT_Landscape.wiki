@@ -1,4 +1,4 @@
-# <img src="https://cdn-icons-png.flaticon.com/512/919/919853.png" alt="Drupal Icon" width="60" height="60" style="vertical-align: middle;">**Collaboration Tools** 
+# <img src="https://cdn-icons-png.flaticon.com/512/919/919853.png" alt="Drupal Icon" width="60" height="60" style="vertical-align: middle;"> **Collaboration Tools** 
 
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/)
