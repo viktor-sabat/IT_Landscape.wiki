@@ -13,9 +13,11 @@
   - [Access the Application](./Collaboration-Tools#4-access-the-application)
 
 [![CMS](https://img.shields.io/badge/CMS-%23B1565A?style=flat&logo=wordpress&logoColor=white)](./CMS)
-- [Introduction to My Chosen CMS](./CMS#introduction-to-my-chosen-cms)
-- [Startup Instructions](./CMS#startup-instructions)
-- [My CV Page](./CMS#My-CV-Page)
+- [Getting Started with Drupal on Docker](./CMS#getting-started-with-drupal-on-docker)
+  - [Introduction to Your Chosen CMS](./CMS#introduction-to-your-chosen-cms)
+  - [Startup Instructions](./CMS#startup-instructions)
+  - [Example of a CV Page](./CMS#example-of-a-cv-page)
+  - [Reference for Help](./CMS#reference-for-help)
 
 [![Databases](https://img.shields.io/badge/Databases-%234C2977?style=flat&logo=sqlite&logoColor=white)](./Databases)
 - [MongoDB Docker Compose](./Databases#mongodb-docker-compose)
