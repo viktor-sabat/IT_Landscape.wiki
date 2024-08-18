@@ -25,7 +25,7 @@
   - [Prerequisites](./Databases#prerequisites)
   - [Open Git Bash](./Databases#open-git-bash)
   - [Create a Project Directory](./Databases#create-a-project-directory)
-  - [Create a `docker-compose.yml` File](./Databases#create-a-docker-composeyml-file)
+  - [Create a docker-compose.yml File](./Databases#create-a-docker-composeyml-file)
   - [Run Docker Compose](./Databases#run-docker-compose)
   - [Verify the MongoDB Container is Running](./Databases#verify-the-mongodb-container-is-running)
   - [Connect to MongoDB using MongoDB Compass](./Databases#connect-to-mongodb-using-mongodb-compass)
