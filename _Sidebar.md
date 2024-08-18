@@ -26,4 +26,4 @@
 
 [![CI/CD](https://img.shields.io/badge/CI%2FCD-%23A74D3D?style=flat&logo=gitlab&logoColor=white)](./CI-CD)
 - [Overview](./CI-CD#Overview)
-- [Documentations](./CI-CD#documentations)
+- [Documentation](./CI-CD#documentation)
