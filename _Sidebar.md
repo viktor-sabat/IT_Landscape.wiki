@@ -19,8 +19,7 @@
   - [Example of a CV Page](./CMS#example-of-a-cv-page)
   - [Reference for Help](./CMS#reference-for-help)
 
-[![Databases](https://img.shields.io/badge/Databases-%234C2977?style=flat&logo=sqlite&logoColor=white)](./Databases)
-- [MongoDB Docker Compose Setup](./Databases#mongodb-docker-compose-setup)
+[![Databases](https://img.shields.io/badge/Databases-%234C2977?style=flat&logo=sqlite&logoColor=white)](./Databases#mongodb-docker-compose-setup)
   - [Introduction](./Databases#introduction)
   - [Prerequisites](./Databases#prerequisites)
   - [Step-by-step Tutorial](./Databases#steps)
