@@ -20,7 +20,7 @@
   - [Reference for Help](./CMS#reference-for-help)
 
 [![Databases](https://img.shields.io/badge/Databases-%234C2977?style=flat&logo=sqlite&logoColor=white)](./Databases)
-- [MongoDB Docker Compose](./Databases#mongodb-docker-compose)
+- [MongoDB Docker Compose Setup](./Databases#mongodb-docker-compose-setup)
   - [Introduction](./Databases#introduction)
   - [Prerequisites](./Databases#prerequisites)
   - [Open Git Bash](./Databases#open-git-bash)
