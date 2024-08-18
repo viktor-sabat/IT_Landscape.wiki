@@ -21,6 +21,14 @@
 
 [![Databases](https://img.shields.io/badge/Databases-%234C2977?style=flat&logo=sqlite&logoColor=white)](./Databases)
 - [MongoDB Docker Compose](./Databases#mongodb-docker-compose)
+  - [Introduction](./Databases#introduction)
+  - [Prerequisites](./Databases#prerequisites)
+  - [Open Git Bash](./Databases#open-git-bash)
+  - [Create a Project Directory](./Databases#create-a-project-directory)
+  - [Create a `docker-compose.yml` File](./Databases#create-a-docker-composeyml-file)
+  - [Run Docker Compose](./Databases#run-docker-compose)
+  - [Verify the MongoDB Container is Running](./Databases#verify-the-mongodb-container-is-running)
+  - [Connect to MongoDB using MongoDB Compass](./Databases#connect-to-mongodb-using-mongodb-compass)
 
 [![CI/CD](https://img.shields.io/badge/CI%2FCD-%23A74D3D?style=flat&logo=gitlab&logoColor=white)](./CI-CD)
 - [Basic Docker Image](./CI-CD#basic-docker-image)
